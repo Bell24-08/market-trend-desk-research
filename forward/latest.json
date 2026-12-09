@@ -1,336 +1,336 @@
 {
- "as_of": "2026-12-07",
- "made_at": "2026-12-08T11:07:13.457Z",
+ "as_of": "2026-12-08",
+ "made_at": "2026-12-09T11:50:34.653Z",
  "version": "forward-v1.0",
  "coins": {
   "BTC": {
    "daily": {
-    "variance": 0.00238403950023761,
-    "typical_move": 0.048826626959453286
+    "variance": 0.0021977322698537517,
+    "typical_move": 0.04687997728085789
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.011858446689274795,
-    "typical_move": 0.10889649530299308
+    "variance": 0.011547021483977415,
+    "typical_move": 0.10745706809687958
    }
   },
   "ETH": {
    "daily": {
-    "variance": 0.002357111701967262,
-    "typical_move": 0.04855009476785047
+    "variance": 0.0021260793230169226,
+    "typical_move": 0.04610942770211882
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.012851136600959644,
-    "typical_move": 0.1133628537086097
+    "variance": 0.012263289060654943,
+    "typical_move": 0.11073973568983693
    }
   },
   "SOL": {
    "daily": {
-    "variance": 0.0026875709674676405,
-    "typical_move": 0.05184178784983828
+    "variance": 0.002514546204687212,
+    "typical_move": 0.05014525106814415
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.01796259928716919,
-    "typical_move": 0.13402462194376522
+    "variance": 0.017309509577318957,
+    "typical_move": 0.13156560940199744
    }
   },
   "XRP": {
    "daily": {
-    "variance": 0.00252734202756018,
-    "typical_move": 0.05027267674950459
+    "variance": 0.0017463901213023022,
+    "typical_move": 0.04178983275035092
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.01678479725371646,
-    "typical_move": 0.12955615482761312
+    "variance": 0.014002681670273206,
+    "typical_move": 0.11833292724458905
    }
   },
   "DOGE": {
    "daily": {
-    "variance": 0.0024809743862593847,
-    "typical_move": 0.049809380504673866
+    "variance": 0.002065377061016691,
+    "typical_move": 0.04544641967214459
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.018153998133657485,
-    "typical_move": 0.1347367735017337
+    "variance": 0.01680020863827905,
+    "typical_move": 0.1296156188052931
    }
   },
   "LINK": {
    "daily": {
-    "variance": 0.0022664880325555118,
-    "typical_move": 0.04760764678657738
+    "variance": 0.002095934658796801,
+    "typical_move": 0.045781378952547955
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.015615086162066315,
-    "typical_move": 0.12496033835608127
+    "variance": 0.01482897833734971,
+    "typical_move": 0.12177429259638387
    }
   },
   "SUI": {
    "daily": {
-    "variance": 0.0027288930400900537,
-    "typical_move": 0.05223880779736511
+    "variance": 0.0021897490791117848,
+    "typical_move": 0.04679475482478549
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.02118012463804851,
-    "typical_move": 0.1455339295080309
+    "variance": 0.01914765654151381,
+    "typical_move": 0.13837505751223306
    }
   },
   "ADA": {
    "daily": {
-    "variance": 0.0020095849294650696,
-    "typical_move": 0.04482839423250703
+    "variance": 0.0016556935546375281,
+    "typical_move": 0.040690214482569736
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.015023343371495468,
-    "typical_move": 0.12256974900641458
+    "variance": 0.01340420030865668,
+    "typical_move": 0.11577651017653227
    }
   },
   "HBAR": {
    "daily": {
-    "variance": 0.0023436192563823103,
-    "typical_move": 0.048410941494483564
+    "variance": 0.0022507224818125644,
+    "typical_move": 0.04744177991825944
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.01991316970211341,
-    "typical_move": 0.14111403084779844
+    "variance": 0.019440642402959042,
+    "typical_move": 0.13942970416291875
    }
   },
   "AVAX": {
    "daily": {
-    "variance": 0.002265313757973693,
-    "typical_move": 0.04759531235293758
+    "variance": 0.00210141869922071,
+    "typical_move": 0.045841233613644276
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.015536275699932819,
-    "typical_move": 0.12464459755614288
+    "variance": 0.014786252978010676,
+    "typical_move": 0.12159873756750386
    }
   },
   "ZEC": {
    "daily": {
-    "variance": 0.008039841113735041,
-    "typical_move": 0.08966516109245018
+    "variance": 0.0053509895636693755,
+    "typical_move": 0.07315045839685064
    },
    "trend": "mixed",
    "weekly": {
-    "variance": 0.053347627340637443,
-    "typical_move": 0.2309710530361704
+    "variance": 0.043340699280252984,
+    "typical_move": 0.2081842916270413
    }
   },
   "LTC": {
    "daily": {
-    "variance": 0.0020730657968028804,
-    "typical_move": 0.045530932307639826
+    "variance": 0.0017448649830131314,
+    "typical_move": 0.041771581045169114
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.015535958284503272,
-    "typical_move": 0.12464332426770104
+    "variance": 0.014249303028204022,
+    "typical_move": 0.11937044453382932
    }
   },
   "XLM": {
    "daily": {
-    "variance": 0.002628787176276485,
-    "typical_move": 0.05127169956493041
+    "variance": 0.0020509382766841187,
+    "typical_move": 0.045287286037961234
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.0190793081442753,
-    "typical_move": 0.1381278688182631
+    "variance": 0.016371256413133667,
+    "typical_move": 0.127950210680302
    }
   },
   "CRO": {
    "daily": {
-    "variance": 0.0022742830201206267,
-    "typical_move": 0.04768944348721871
+    "variance": 0.0019257916685417845,
+    "typical_move": 0.04388384290991144
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.01657026741355358,
-    "typical_move": 0.1287255507409216
+    "variance": 0.015236212057941055,
+    "typical_move": 0.12343505198257526
    }
   },
   "AAVE": {
    "daily": {
-    "variance": 0.0028893753592465045,
-    "typical_move": 0.05375291023978613
+    "variance": 0.003435055265479658,
+    "typical_move": 0.05860934452354554
    },
-   "trend": "down",
+   "trend": "mixed",
    "weekly": {
-    "variance": 0.0208941843195501,
-    "typical_move": 0.1445482075971546
+    "variance": 0.02292407275479896,
+    "typical_move": 0.15140697723288368
    }
   },
   "DOT": {
    "daily": {
-    "variance": 0.002784702411093802,
-    "typical_move": 0.05277027961924972
+    "variance": 0.002225452799104426,
+    "typical_move": 0.04717470507702646
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.01900568706774409,
-    "typical_move": 0.13786111514036178
+    "variance": 0.016732025626086628,
+    "typical_move": 0.12935233135157104
    }
   },
   "ARB": {
    "daily": {
-    "variance": 0.0030789257333904895,
-    "typical_move": 0.05548806838763167
+    "variance": 0.002635219535058362,
+    "typical_move": 0.05133438939987854
    },
    "trend": "mixed",
    "weekly": {
-    "variance": 0.022410929579147518,
-    "typical_move": 0.1497028041793056
+    "variance": 0.020567075505446848,
+    "typical_move": 0.14341225716599976
    }
   },
   "SEI": {
    "daily": {
-    "variance": 0.0029724015673694964,
-    "typical_move": 0.05451973557684865
+    "variance": 0.0026641083870568736,
+    "typical_move": 0.051615001569862165
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.021834973039347887,
-    "typical_move": 0.14776661679604053
+    "variance": 0.0204739219059036,
+    "typical_move": 0.14308711299730525
    }
   },
   "BCH": {
    "daily": {
-    "variance": 0.002590372181448297,
-    "typical_move": 0.05089569904666107
+    "variance": 0.0020105700500604408,
+    "typical_move": 0.04483938057177464
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.017211478298254607,
-    "typical_move": 0.13119252378948507
+    "variance": 0.015091637490036867,
+    "typical_move": 0.12284802599161643
    }
   },
   "CRV": {
    "daily": {
-    "variance": 0.003971962201007698,
-    "typical_move": 0.06302350514695051
+    "variance": 0.0037361941059260917,
+    "typical_move": 0.06112441497410091
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.030147801126849158,
-    "typical_move": 0.17363122163611347
+    "variance": 0.029348367815266698,
+    "typical_move": 0.17131365332414897
    }
   },
   "SHIB": {
    "daily": {
-    "variance": 0.002016684684161096,
-    "typical_move": 0.04490751255815775
+    "variance": 0.0014344906020926395,
+    "typical_move": 0.03787466966314874
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.014698260181746843,
-    "typical_move": 0.12123638142796428
+    "variance": 0.012493137810532459,
+    "typical_move": 0.11177270601775935
    }
   },
   "UNI": {
    "daily": {
-    "variance": 0.0032661046668920135,
-    "typical_move": 0.057149843979594675
+    "variance": 0.002445867699225771,
+    "typical_move": 0.04945571452547998
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.024477728731422156,
-    "typical_move": 0.15645359929200145
+    "variance": 0.021118777687202175,
+    "typical_move": 0.1453230115542689
    }
   },
   "FET": {
    "daily": {
-    "variance": 0.005136527228394977,
-    "typical_move": 0.07166956975170827
+    "variance": 0.0033575432554949977,
+    "typical_move": 0.057944311675047086
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.035532257184690205,
-    "typical_move": 0.18850001905753275
+    "variance": 0.027755184719325136,
+    "typical_move": 0.16659887370365123
    }
   },
   "NEAR": {
    "daily": {
-    "variance": 0.005073581249206714,
-    "typical_move": 0.07122907586938577
+    "variance": 0.004079364013683941,
+    "typical_move": 0.06386989912066514
    },
    "trend": "mixed",
    "weekly": {
-    "variance": 0.03422631033905353,
-    "typical_move": 0.185003541423005
+    "variance": 0.029805312988701767,
+    "typical_move": 0.1726421529890709
    }
   },
   "DASH": {
    "daily": {
-    "variance": 0.0029148350100217137,
-    "typical_move": 0.05398921197815091
+    "variance": 0.0019085971371334473,
+    "typical_move": 0.0436874940587515
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.023213457483071173,
-    "typical_move": 0.15235963206529207
+    "variance": 0.01819459529850859,
+    "typical_move": 0.13488734298854207
    }
   },
   "ICP": {
    "daily": {
-    "variance": 0.0024744580559720826,
-    "typical_move": 0.049743924814715644
+    "variance": 0.001615943383069002,
+    "typical_move": 0.04019879827891627
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.01930647433721716,
-    "typical_move": 0.13894773959016807
+    "variance": 0.01455732749086992,
+    "typical_move": 0.1206537504218991
    }
   },
   "INJ": {
    "daily": {
-    "variance": 0.004132015895780187,
-    "typical_move": 0.06428075836344953
+    "variance": 0.003546878669690639,
+    "typical_move": 0.05955567705677301
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.02886819406381991,
-    "typical_move": 0.1699064273764236
+    "variance": 0.0261703422223699,
+    "typical_move": 0.16177250144066482
    }
   },
   "ALGO": {
    "daily": {
-    "variance": 0.007573968966319051,
-    "typical_move": 0.08702855259234782
+    "variance": 0.007517334613292612,
+    "typical_move": 0.08670256405258504
    },
    "trend": "mixed",
    "weekly": {
-    "variance": 0.0492264983767816,
-    "typical_move": 0.22187045404195124
+    "variance": 0.04956708520757004,
+    "typical_move": 0.22263666635927254
    }
   },
   "XCN": {
    "daily": {
-    "variance": 0.003914385852768491,
-    "typical_move": 0.06256505296703976
+    "variance": 0.002234736819921959,
+    "typical_move": 0.04727300307704133
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.041152733702649456,
-    "typical_move": 0.20286136572213412
+    "variance": 0.03287935208517944,
+    "typical_move": 0.1813266447193557
    }
   },
   "LDO": {
    "daily": {
-    "variance": 0.003132328156707469,
-    "typical_move": 0.05596720608273625
+    "variance": 0.0028653101496069174,
+    "typical_move": 0.05352859188888605
    },
    "trend": "down",
    "weekly": {
-    "variance": 0.024706101060726286,
-    "typical_move": 0.157181745316453
+    "variance": 0.023638849700107087,
+    "typical_move": 0.15374930796627048
    }
   }
  }
