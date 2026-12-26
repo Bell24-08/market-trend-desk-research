@@ -1,45 +1,45 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "horizons": {
   "1": {
-   "scored": 1410,
-   "days": 47,
-   "improvement": 0.24365862076540912,
-   "dm_t": 1.8336854799445517,
-   "dm_p": 0.03335028957854835,
+   "scored": 1440,
+   "days": 48,
+   "improvement": 0.24631105543606258,
+   "dm_t": 1.9177023577508374,
+   "dm_p": 0.027574314086718732,
    "coins_better": 29,
    "coins_scored": 30,
-   "forecast_to_realised": 1.0426778270291381
+   "forecast_to_realised": 1.0524882272610308
   },
   "7": {
-   "scored": 1230,
-   "days": 41,
-   "improvement": 0.17318541817675215,
-   "dm_t": 1.9359962154641486,
-   "dm_p": 0.02643401400426193,
+   "scored": 1260,
+   "days": 42,
+   "improvement": 0.17601652676857682,
+   "dm_t": 2.0040898357359866,
+   "dm_p": 0.022530150039483665,
    "coins_better": 28,
    "coins_scored": 30,
-   "forecast_to_realised": 1.0347003468451779
+   "forecast_to_realised": 1.040213912539405
   }
  },
- "predictions_made": 2880,
- "forecast_days": 48,
+ "predictions_made": 2940,
+ "forecast_days": 49,
  "voided_scores": 0,
  "ranges": {
   "1": {
-   "scored": 1410,
-   "coverage": 0.9078014184397163,
-   "below": 0.075177304964539,
-   "above": 0.01702127659574468
+   "scored": 1440,
+   "coverage": 0.9097222222222222,
+   "below": 0.07361111111111111,
+   "above": 0.016666666666666666
   },
   "7": {
-   "scored": 1230,
-   "coverage": 0.8105691056910569,
-   "below": 0.183739837398374,
-   "above": 0.005691056910569106
+   "scored": 1260,
+   "coverage": 0.8150793650793651,
+   "below": 0.17936507936507937,
+   "above": 0.005555555555555556
   }
  },
- "range_rows": 2880,
+ "range_rows": 2940,
  "range_gaps": 0,
  "missed_forecast_days": [
   "2026-12-02"
